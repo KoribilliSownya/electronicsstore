@@ -1,0 +1,118 @@
+import { useEffect, useState } from "react";
+import { useParams, useNavigate } from "react-router-dom";
+import api from "../services/api";
+
+function EditProduct() {
+
+  const { id } = useParams();
+
+  const navigate = useNavigate();
+
+  const [formData, setFormData] = useState({
+    title: "",
+    brand: "",
+    category: "",
+    price: "",
+    stock: "",
+    image: "",
+    description: "",
+    rating: {
+      rate: 0,
+      count: 0
+    }
+  });
+
+  useEffect(() => {
+    getProduct();
+  }, []);
+
+  async function getProduct() {
+
+    const response = await api.get(
+      `/products/${id}`
+    );
+
+    setFormData(response.data);
+  }
+
+  function handleChange(e) {
+    setFormData({
+      ...formData,
+      [e.target.name]: e.target.value
+    });
+  }
+
+  async function handleSubmit(e) {
+
+    e.preventDefault();
+
+    await api.put(
+      `/products/${id}`,
+      formData
+    );
+
+    navigate("/products");
+  }
+
+  return (
+    <div className="form-container">
+      <form onSubmit={handleSubmit}>
+
+        <input
+          type="text"
+          name="title"
+          value={formData.title}
+          onChange={handleChange}
+        />
+
+        <input
+          type="text"
+          name="brand"
+          value={formData.brand}
+          onChange={handleChange}
+        />
+
+        <input
+          type="text"
+          name="category"
+          value={formData.category}
+          onChange={handleChange}
+        />
+
+        <input
+          type="number"
+          name="price"
+          value={formData.price}
+          onChange={handleChange}
+        />
+
+        <input
+          type="number"
+          name="stock"
+          value={formData.stock}
+          onChange={handleChange}
+        />
+
+        <input
+          type="text"
+          name="image"
+          value={formData.image}
+          onChange={handleChange}
+        />
+
+        <textarea
+          name="description"
+          value={formData.description}
+          onChange={handleChange}
+        />
+
+        <button className="submit-btn">
+          Update Product
+        </button>
+
+      </form>
+    </div>
+  );
+}
+
+export default EditProduct;

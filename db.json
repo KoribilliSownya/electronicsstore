@@ -1,0 +1,166 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "sownya",
+      "email": "sownyakoribilli@gmail.com",
+      "password": "admin123"
+    },
+    {
+      "name": "maaya",
+      "email": "maaya@gmail.com",
+      "password": "maya123",
+      "id": "QsIzSPlSGZ4"
+    },
+    {
+      "name": "Nani",
+      "email": "nani@gmail.com",
+      "password": "nani123",
+      "id": "OL1PVHsvWk0"
+    }
+  ],
+  "products": [
+    
+    {
+      "id": "1",
+      "title": "Apple iPhone 16",
+      "price": 79999,
+      "description": "Latest Apple smartphone with A18 chip, 48MP camera, and 256GB storage.",
+      "category": "Mobile",
+      "brand": "Apple",
+      "stock": "23",
+      "image": "https://images.unsplash.com/photo-1592750475338-74b7b21085ab",
+      "rating": {
+        "rate": 4.9,
+        "count": 320
+      }
+    },
+    {
+      "id": "2",
+      "title": "Dell XPS 13 Laptop",
+      "price": 114999,
+      "description": "13-inch premium laptop with Intel Core Ultra processor, 16GB RAM and 512GB SSD.",
+      "category": "Laptop",
+      "brand": "Dell",
+      "stock": 15,
+      "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853",
+      "rating": {
+        "rate": 4.8,
+        "count": 215
+      }
+    },
+    {
+      "id": "3",
+      "title": "Sony WH-1000XM5 Headphones",
+      "price": 29999,
+      "description": "Wireless noise-cancelling headphones with premium sound quality.",
+      "category": "Headphones",
+      "brand": "Sony",
+      "stock": 40,
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e",
+      "rating": {
+        "rate": 4.8,
+        "count": 412
+      }
+    },
+    {
+      "id": "4",
+      "title": "Samsung Galaxy Watch 7",
+      "price": 27999,
+      "description": "Smartwatch with health tracking, GPS, and AMOLED display.",
+      "category": "Smart Watch",
+      "brand": "Samsung",
+      "stock": 30,
+      "image": "https://images.unsplash.com/photo-1546868871-7041f2a55e12",
+      "rating": {
+        "rate": 4.6,
+        "count": 184
+      }
+    },
+    {
+      "id": "5",
+      "title": "Smart Refrigerator",
+      "price": 8499,
+      "description": "New model smart firdge last longing storage",
+      "category": "Storage",
+      "brand": "Samsung",
+      "stock": 60,
+      "image": "https://i.pinimg.com/736x/58/c8/da/58c8daa00214f701aee840740e420e54.jpg",
+      "rating": {
+        "rate": 4.7,
+        "count": 275
+      }
+    },
+    {
+      "id": "6",
+      "title": "Canon EOS R50 Camera",
+      "price": 68999,
+      "description": "Mirrorless camera with 24.2MP sensor and 4K video recording.",
+      "category": "Camera",
+      "brand": "Canon",
+      "stock": 12,
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32",
+      "rating": {
+        "rate": 4.9,
+        "count": 158
+      }
+    },
+    {
+      "id": "9",
+      "title": "Samsung 27-inch LED Monitor",
+      "price": 16999,
+      "description": "Full HD IPS monitor with vibrant colors and slim bezels.",
+      "category": "Monitor",
+      "brand": "Samsung",
+      "stock": 20,
+      "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf",
+      "rating": {
+        "rate": 4.5,
+        "count": 167
+      }
+    },
+    {
+      "id": "10",
+      "title": "boAt Stone 1200 Speaker",
+      "price": 4999,
+      "description": "Portable Bluetooth speaker with powerful bass and 9-hour battery.",
+      "category": "Speaker",
+      "brand": "boAt",
+      "stock": 55,
+      "image": "https://images.unsplash.com/photo-1545454675-3531b543be5d",
+      "rating": {
+        "rate": 4.4,
+        "count": 289
+      }
+    },
+    {
+      "title": "A.C",
+      "brand": "Whirlpool",
+      "category": "Coolings",
+      "price": "699993",
+      "stock": "45",
+      "image": "https://tse1.mm.bing.net/th/id/OIP._3GUouwC6TynOENd6izveAHaHa?r=0&pid=ImgDet&w=197&h=197&c=7&dpr=1.3&o=7&rm=3",
+      "description": "whirlpooll AC to quickly and efficiently cool your space. While most Whirlpool window air conditioners are ideal for small to medium-sized rooms, the brand's split air conditioners include the unique 3D cooling technology. This air conditioner cools all the corners of your room thanks to the 3D power cool technology. ",
+      "rating": {
+        "rate": 0,
+        "count": 0
+      },
+      "id": "mKh6P-cxJXg"
+    },
+    {
+      "title": "Microwave Oven",
+      "brand": "LG",
+      "category": "kitchen",
+      "price": "15300",
+      "stock": "40",
+      "image": "https://tse2.mm.bing.net/th/id/OIP.w9PvRFckthzkm7g7LlmTIwHaJ2?r=0&pid=ImgDet&w=184&h=244&c=7&dpr=1.3&o=7&rm=3",
+      "description": "Microwave ovens operate by emitting microwaves, a type of electromagnetic radiation, typically at a frequency of about 2.45 gigahertz",
+      "rating": {
+        "rate": 0,
+        "count": 0
+      },
+      "id": "MgKlb8GIpe4"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
