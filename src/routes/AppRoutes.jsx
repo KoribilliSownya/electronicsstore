@@ -9,6 +9,7 @@ import Register from "../pages/Register";
 import Login from "../pages/Login";
 import Logout from "../pages/Logout";
 import ProtectedRoute from "./ProtectedRoute";
+import Favorites from "../pages/Favorites";
 
 function AppRoutes() {
   return (
@@ -51,7 +52,10 @@ element={<Register/>}
   element={<Logout />}
 />
 
-
+<Route
+  path="/favorites"
+  element={<Favorites />}
+/>
     </Routes>
   );
 }

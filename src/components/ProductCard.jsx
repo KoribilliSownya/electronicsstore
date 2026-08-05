@@ -1,6 +1,10 @@
 import { Link } from "react-router-dom";
 
+import { useDispatch } from "react-redux";
+import { addFavorite } from "../features/favoriteSlice";
+
 function ProductCard({ product, onDelete }) {
+  const dispatch = useDispatch();
   return (
     <div className="card">
       <img
@@ -32,6 +36,13 @@ function ProductCard({ product, onDelete }) {
       >
         Delete
       </button>
+
+      <button
+  className="favorite-btn"
+  onClick={() => dispatch(addFavorite(product))}
+>
+  ❤️ Favorite
+</button>
     </div>
   );
 }

@@ -342,3 +342,84 @@ select:focus{
   background:#1d4ed8;
   transform:scale(1.05);
 }
+.favorite-btn{
+  display:block;
+  width:90%;
+  margin:10px auto;
+  padding:10px;
+  border:none;
+  border-radius:8px;
+  background:#ec4899;
+  color:white;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+.favorite-btn:hover{
+  background:#db2777;
+}
+.favorites-container{
+  padding:40px;
+  min-height:80vh;
+}
+
+.page-title{
+  text-align:center;
+  margin-bottom:30px;
+}
+
+.favorites-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:25px;
+}
+
+.favorite-card{
+  background:white;
+  border-radius:15px;
+  overflow:hidden;
+  box-shadow:0 8px 20px rgba(0,0,0,.1);
+  transition:.3s;
+}
+
+.favorite-card:hover{
+  transform:translateY(-5px);
+}
+
+.favorite-card img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+}
+
+.favorite-content{
+  padding:20px;
+}
+
+.favorite-content h2{
+  margin-bottom:10px;
+}
+
+.favorite-content p{
+  margin:8px 0;
+}
+
+.favorite-content button{
+  width:100%;
+  padding:12px;
+  margin-top:15px;
+  border:none;
+  background:crimson;
+  color:white;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.favorite-content button:hover{
+  background:darkred;
+}
+
+.empty-favorites{
+  text-align:center;
+  margin-top:80px;
+}

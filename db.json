@@ -20,7 +20,6 @@
     }
   ],
   "products": [
-    
     {
       "id": "1",
       "title": "Apple iPhone 16",
@@ -150,7 +149,7 @@
     {
       "title": "Microwave Oven",
       "brand": "LG",
-      "category": "kitchen",
+      "category": "kitchen Appliances",
       "price": "15300",
       "stock": "40",
       "image": "https://tse2.mm.bing.net/th/id/OIP.w9PvRFckthzkm7g7LlmTIwHaJ2?r=0&pid=ImgDet&w=184&h=244&c=7&dpr=1.3&o=7&rm=3",
@@ -160,7 +159,151 @@
         "count": 0
       },
       "id": "MgKlb8GIpe4"
-    }
+    },
+    {
+      "title": "Toaster",
+      "brand": "Wonderchef Regalia 2-Slice Pop-up Toaster ",
+      "category": "kitchen Appliances",
+      "price": "15300",
+      "stock": "40",
+      "image": "https://th.bing.com/th/id/OIP.JOQACks2bqt5B3ekeS30LwHaGN?w=208&h=175&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
+      "description": "GOLDEN, CRISPY TOAST, YOUR WAY: Customize your toast with 7 variable browning controls, to select your desired level of toasting.\nMID-CYCLE CANCEL FUNCTION: Have full control and flexibility over your toasting process.\nAUTO POP-UP FEATURE: Retrieve your toasted bread effortlessly and safely.\nCOOL-TOUCH BODY: Handle and operate the appliance with ease and comfort.\nPROTECTIVE LID-COVER: Keep your toaster clean and dust free.\nEASY TO CLEAN: Simply slide out the crumb tray to clear out the accumulated breadcrumbs.\n",
+      "rating": {
+        "rate": 0,
+        "count": 0
+      },
+      "id": "rJ8WFf9TU8Q"
+    },
+    {
+  "title": "Apple iPad Air M3",
+  "brand": "Apple",
+  "category": "Tablet",
+  "price": 64999,
+  "stock": 18,
+  "image": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0",
+  "description": "Apple iPad Air with M3 chip, 11-inch Liquid Retina display, Wi-Fi, and 128GB storage.",
+  "rating": {
+    "rate": 4.9,
+    "count": 245
+  }
+},
+{
+  "title": "HP LaserJet Pro Printer",
+  "brand": "HP",
+  "category": "Printer",
+  "price": 15999,
+  "stock": 20,
+  "image": "https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6",
+  "description": "High-speed monochrome laser printer suitable for office and home use.",
+  "rating": {
+    "rate": 4.5,
+    "count": 180
+  }
+},
+{
+  "title": "Logitech MX Master 3S Mouse",
+  "brand": "Logitech",
+  "category": "Accessories",
+  "price": 8999,
+  "stock": 55,
+  "image": "https://images.unsplash.com/photo-1527814050087-3793815479db",
+  "description": "Wireless ergonomic mouse with ultra-fast scrolling and USB-C charging.",
+  "rating": {
+    "rate": 4.8,
+    "count": 390
+  }
+},
+{
+  "title": "ASUS ROG Gaming Keyboard",
+  "brand": "ASUS",
+  "category": "Gaming",
+  "price": 6999,
+  "stock": 35,
+  "image": "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae",
+  "description": "Mechanical RGB gaming keyboard with customizable lighting effects.",
+  "rating": {
+    "rate": 4.7,
+    "count": 270
+  }
+},
+{
+  "title": "Epson Projector",
+  "brand": "Epson",
+  "category": "Projector",
+  "price": 45999,
+  "stock": 8,
+  "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3",
+  "description": "Full HD projector with bright display for home theater and office presentations.",
+  "rating": {
+    "rate": 4.6,
+    "count": 110
+  }
+},
+{
+  "title": "Philips Air Fryer",
+  "brand": "Philips",
+  "category": "Kitchen Appliances",
+  "price": 10999,
+  "stock": 22,
+  "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c",
+  "description": "Healthy cooking with Rapid Air technology and digital touch controls.",
+  "rating": {
+    "rate": 4.8,
+    "count": 215
+  }
+},
+{
+  "title": "Mi Smart TV 43 Inch",
+  "brand": "Xiaomi",
+  "category": "Television",
+  "price": 28999,
+  "stock": 16,
+  "image": "https://images.unsplash.com/photo-1593784991095-a205069470b6",
+  "description": "43-inch Full HD Android Smart TV with Dolby Audio support.",
+  "rating": {
+    "rate": 4.6,
+    "count": 325
+  }
+},
+{
+  "title": "TP-Link WiFi Router",
+  "brand": "TP-Link",
+  "category": "Networking",
+  "price": 3499,
+  "stock": 75,
+  "image": "https://images.unsplash.com/photo-1606904825846-647eb07f5be2",
+  "description": "Dual-band wireless router with high-speed internet and parental controls.",
+  "rating": {
+    "rate": 4.5,
+    "count": 280
+  }
+},
+{
+  "title": "Whirlpool Washing Machine",
+  "brand": "Whirlpool",
+  "category": "Home Appliances",
+  "price": 23999,
+  "stock": 14,
+  "image": "https://images.unsplash.com/photo-1626806787461-102c1bfaaea1",
+  "description": "7kg fully automatic top-load washing machine with smart sensors.",
+  "rating": {
+    "rate": 4.7,
+    "count": 198
+  }
+},
+{
+  "title": "Dyson Vacuum Cleaner",
+  "brand": "Dyson",
+  "category": "Home Appliances",
+  "price": 32999,
+  "stock": 10,
+  "image": "https://images.unsplash.com/photo-1581578731548-c64695cc6952",
+  "description": "Cordless vacuum cleaner with powerful suction and HEPA filtration.",
+  "rating": {
+    "rate": 4.9,
+    "count": 145
+  }
+}
   ],
   "$schema": "./node_modules/json-server/schema.json"
 }
